@@ -1,15 +1,17 @@
 """Check that every live source carries one of the dated author blocks in docs/AUTHOR.md.
 
-Two blocks are valid. The block of 2026-11-18 (byline "Bien Don Busico", University of the
-Philippines Diliman, Quezon City) is used on N1 and on every paper submitted from that date; the
+Three blocks are valid. The block of 2026-12-01 (byline "Bien Don Busico", Department of Chemical
+Engineering, University of the Philippines Diliman, Quezon City 1101, and the university e-mail) is
+used on N1 at ISA Transactions and on every paper submitted from that date; the block of 2026-11-18
+(the same byline, the university without department or postal code, and the Gmail address) and the
 block of 2026-10-09 (byline "Bien Busico", Mapua Malayan Colleges Mindanao, Davao City, with the
-accent) stays on what was published or submitted with it. Scans the tracked text files and reports
+accent) stay on what was published or submitted with them. Scans the tracked text files and reports
 file:line for each of these:
 - a retired affiliation form: singular "Malayan College Mindanao", unaccented "Mapua", or an
   added "Davao del Sur";
-- an author e-mail other than bienbusico@gmail.com;
-- an elsarticle `\\address{...}` that is not exactly one of the two canonical ones;
-- a file that mixes the two blocks (one block's byline with the other block's address);
+- an author e-mail other than bgbusico@up.edu.ph and bienbusico@gmail.com;
+- an elsarticle `\\address{...}` that is not exactly one of the three canonical ones;
+- a file that mixes blocks with different bylines (one block's byline with another's address);
 - in the private repo, a source of N1 (`paper/`) that carries the superseded 2026-10-09 block.
 
 Files that record what was actually sent (the frozen M2 upload set, dated logs, review records)
@@ -26,7 +28,12 @@ import subprocess
 import sys
 from pathlib import Path
 
-# The two dated blocks of docs/AUTHOR.md: (byline in \\author{...}, \\address{...}).
+# The dated blocks of docs/AUTHOR.md: (byline in \\author{...}, \\address{...}).
+BLOCK_2026_12_01 = (
+    r"\author{Bien Don Busico}",
+    r"\address{Department of Chemical Engineering, University of the Philippines Diliman, "
+    r"Quezon City 1101, Philippines}",
+)
 BLOCK_2026_11_18 = (
     r"\author{Bien Don Busico}",
     r"\address{University of the Philippines Diliman, Quezon City, Philippines}",
@@ -35,9 +42,11 @@ BLOCK_2026_10_09 = (
     r"\author{Bien Busico}",
     r"\address{Map\'ua Malayan Colleges Mindanao, Davao City, Philippines}",
 )
-CANONICAL_ADDRESSES = (BLOCK_2026_11_18[1], BLOCK_2026_10_09[1])
-EMAIL = "bienbusico@gmail.com"
-# In the private repo, paper/ holds N1's working copy, which must carry the 2026-11-18 block.
+BLOCKS = (BLOCK_2026_12_01, BLOCK_2026_11_18, BLOCK_2026_10_09)
+CANONICAL_ADDRESSES = tuple(block[1] for block in BLOCKS)
+EMAILS = ("bgbusico@up.edu.ph", "bienbusico@gmail.com")
+# In the private repo, paper/ holds N1's working copy, which must not carry the 2026-10-09 block
+# (N1 went to JPC with the 2026-11-18 block and goes to ISA Transactions with the 2026-12-01 one).
 # (In the public repo paper/ is M1's frozen preprint and is not touched by this rule.)
 N1_SOURCES = "paper/"
 
@@ -104,7 +113,7 @@ def findings(path: str, n1_source: bool = False) -> list[tuple[int, str, str]]:
         for name, rule in RULES:
             for m in rule.finditer(line):
                 hit = m.group(0)
-                if name == "other author e-mail" and hit.lower() == EMAIL:
+                if name == "other author e-mail" and hit.lower() in EMAILS:
                     continue
                 if name == "non-canonical \\address" and hit in CANONICAL_ADDRESSES:
                     continue
@@ -112,11 +121,8 @@ def findings(path: str, n1_source: bool = False) -> list[tuple[int, str, str]]:
         for old in BLOCK_2026_10_09:
             if n1_source and old in line:
                 found.append((lineno, "superseded block in an N1 source", old))
-    # One block per file: a byline and an address from different dated blocks.
-    for byline, address in (
-        (BLOCK_2026_11_18[0], BLOCK_2026_10_09[1]),
-        (BLOCK_2026_10_09[0], BLOCK_2026_11_18[1]),
-    ):
+    # One block per file: a byline and an address from blocks with different bylines.
+    for byline, address in sorted({(a[0], b[1]) for a in BLOCKS for b in BLOCKS if a[0] != b[0]}):
         if byline in text and address in text:
             found.append((0, "mixed author blocks", f"{byline} with {address}"))
     return found

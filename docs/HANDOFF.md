@@ -89,6 +89,11 @@ Then jump to **§0.5 Current state & resume here** (immediately below).
 > institutional e-mail address that the journal requires of the corresponding author, which goes
 > on the title page and the cover letter before the final build. After submission, the
 > as-submitted copy is frozen here beside `paper/n1_jpc/` (`docs/PAPER_LIFECYCLE.md`).
+> **2026-12-01.** Bien gave the university e-mail and the department's address: a new author block
+> of 2026-12-01 (Department of Chemical Engineering, University of the Philippines Diliman, Quezon
+> City 1101, Philippines; bgbusico@up.edu.ph) in `docs/AUTHOR.md`, which the checker now accepts
+> beside the two older blocks. He registered on ISA Transactions' EM and read Chen et al. in full.
+> The final upload set is built in the private repo (`paper/submission_isa_v1/`); next, his upload.
 >
 > **Status update 2026-11-03 (M1 session).** N1 Phase 1 has run (pre-registration Section 9,
 > steps 5 to 7; runner 5ed6f0c, stage A 133b0f3, stage B and verdicts bd6454d; no deviation
