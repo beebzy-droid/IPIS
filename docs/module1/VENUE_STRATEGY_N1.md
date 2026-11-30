@@ -107,3 +107,89 @@ journal's own pages, never aggregators)
   performance benchmark in Harris's sense.
 - **If JPC declines at the desk:** ISA Transactions (Section 4, step 3), after rule 1's 24-month
   fit count; Control Engineering Practice only with a plant case of the diagnosis.
+
+## 6. Outcome at JPC and the next venue, 2026-11-30
+
+**Outcome.** Submitted 2026-11-25 at 05:17Z; declined by the Editor-in-Chief on 2026-11-26 at
+14:33Z, 1.4 days later, without reviewers. Reason, paraphrased: the results may be of interest, but
+the technical development applies known techniques to well-characterized processes and makes no
+significant contribution to process systems and process control. The letter is in the private
+repo, `paper/submission_v1/DECISION_2026-11-26.md`.
+
+**Diagnosis.** The verdict describes the paper as the paper describes itself. N1 claims "their
+analysis and remedy under laboratory delay", not new control theory: it attributes the stability
+limit to Levin and May (1976) and the compensation to Åström (1970), and its evidence is the
+simulated Tennessee Eastman plant and the 2007 debutanizer data. The cover letter led with that
+control content, as Section 5 planned, and a control journal's desk read it as known. In Section 1's
+terms this is a fit failure, not a judgement of the science: nobody reviewed it. Claiming more
+control novelty would be novelty inflation, which the program refuses. The remedy is a venue whose
+readers value an analysis of a measurement method in practice.
+
+**Record.** 11 decided submissions, 9 at the desk (82 %), 2 reviewed, 1 accepted. JPC let 1 of 3
+past the desk; CACE 0 of 3. Novelty or significance is the stated reason in 5 of the 9 desk
+decisions (`docs/reviews/REVIEW_LOG.md`, program decision record).
+
+**Lesson.** Three emails to the predecessor's Senior Editor went unanswered (4, 7 and 19 November).
+From a journal that had already declined this line of work twice, silence was the answer. Proposed
+rule, for Bien to ratify: no reply within 14 days to a presubmission inquiry counts as a decline.
+
+**Elsevier's transfer offer against rules 1 to 3.** Offer of 2026-11-26, reminder 2026-11-29, no
+deadline stated; "Decline all" on the offer page stops the reminders. Charges as shown in the
+offer, excluding taxes.
+
+| Journal | Rule 3: no charge | Rule 1: fit in the last 24 months | Program history | Verdict |
+|---|---|---|---|---|
+| Computers & Chemical Engineering | Yes, subscription route | Soft sensors in scope | 0 of 3 past the desk (M1, M3, M4) | Excluded (Section 1) |
+| Chemical Engineering Research and Design | Yes, subscription route | Not found in a first search | None | Possible, after a full count |
+| Digital Chemical Engineering | No: gold open access, US$2,060 | Soft sensors yes (an industrial soft sensor, 2026) | None | Excluded by rule 3 |
+| Results in Control and Optimization | No: gold open access, US$2,350 | Not counted | None | Excluded by rule 3 |
+| Results in Engineering | No: gold open access, US$2,320 | Not counted | None | Excluded by rule 3 |
+
+Elsevier waives a charge in full only when every author is in a Research4Life Group A country
+(least-developed countries, or a total GNI of at most US$500 million). The Philippines is neither,
+so the gold open-access routes would cost at least part of the charge.
+
+**ISA Transactions, the fallback that Section 5 fixed, checked on 2026-11-30.**
+- Rule 1 met. Chen, Wu, Dong and Hao, "A novel adaptive soft sensing framework for label delay in
+  industrial data streams", ISA Transactions (2025), doi:10.1016/j.isatra.2025.09.007: updating a
+  soft sensor when the quality labels arrive late.
+- Scope, from the journal's page (https://shop.elsevier.com/journals/isa-transactions/0019-0578):
+  its measurement topics include inferential measurement and soft sensors. ISA's description of the
+  journal says research articles are normally illustrated with simulations, and defines an
+  "Analysis" article as a fundamental, mathematical analysis of a practice-relevant application or
+  methodology, with its implications, recommendations and credible examples. That is N1's shape.
+- Rule 3 met: a hybrid journal, so the subscription route costs nothing (open access is optional,
+  US$3,950).
+- Time: Elsevier's page for the journal gives 241 days from submission to acceptance.
+- Q1: general knowledge, not yet verified on Scopus.
+- To read before formatting: ISA forbids entering its own intellectual property (its standards and
+  publications) into AI tools. That concerns ISA's content, not an author's AI-assisted manuscript,
+  but whether the journal adds anything to Elsevier's disclosure policy must be read in its Guide
+  for Authors.
+
+**Related work that N1 does not yet cite**, found on 2026-11-30, to be read and positioned before
+any resubmission:
+1. Chen et al., ISA Transactions 2025 (above): label delay for point predictions and model updating.
+2. Lee and Lee, "Adaptive Conformal Prediction for Full-Scale Plant pH Forecasting under Process
+   Drift", Proceedings of the 15th Symposium on Conformal and Probabilistic Prediction with
+   Applications, PMLR 329, 1043-1045 (2026): adaptive conformal intervals for a soft sensor on
+   historical plant data. The closest real-plant application; to be read in full.
+3. Diniz et al., "Enhancing Operational Safety with Conformal Prediction in Soft Sensors",
+   IFAC-PapersOnLine 59(32), 84-89 (2025): conformal intervals for a soft sensor running in a PLC,
+   with a sliding window.
+4. Drift-aware multi-scale dynamic learning for soft sensing under label latency (sintering),
+   arXiv 2604.09358 (2026).
+The October sweep missed the first of these, although it falls within the sweep's window.
+
+**Options put to Bien on 2026-11-30.** Nothing is built until he chooses (the ratify-before-building
+rule).
+- **A. ISA Transactions** (recommended). Before submitting: the four papers above; a first page that
+  leads with the measurement problem and its deliverable, the tuning chart; a cover letter in the
+  terms of ISA's "Analysis" category; ISA formatting. No new experiments.
+- **B. CERD**, by the one-click transfer, after its 24-month fit count. The same text changes; the
+  files carry over.
+- **C. Plant data with documented laboratory delays first**, then Control Engineering Practice, which
+  Section 5 allows only with a plant case. Weeks to months, and a data release.
+
+Excluded: JPC (declined this work twice), CACE (0 of 3 at the desk), and the gold open-access
+offers (rule 3).

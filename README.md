@@ -53,7 +53,7 @@ IPIS addresses all three with one architecture, validated across heterogeneous b
 
 | Module | Status | Notes |
 |---|---|---|
-| Module 1 — Soft Sensor | ✅ Complete | Predecessor rejected after peer review at Journal of Process Control (JPROCONT-D-26-00618); narrowed to one claim and resubmitted there as a new manuscript, under review (JPROCONT-D-26-01273, 2026-11-25) |
+| Module 1 — Soft Sensor | ✅ Complete | Predecessor rejected after peer review at Journal of Process Control (JPROCONT-D-26-00618); narrowed to one claim and resubmitted there as a new manuscript (JPROCONT-D-26-01273, 2026-11-25), desk-rejected the next day; next venue being chosen |
 | Module 2 — Predictive Maintenance | ✅ Complete | Feature-complete (2A–2D); SCC paper **accepted** in *Reliability Engineering & System Safety* (2026-10-09), in production |
 | Module 3 — Real-Time Optimization | ✅ Complete | Paper paused after desk rejections (latest CJCE 1404930) |
 | Module 4 — Integration (composed certificate) | ✅ Under review | Closed-loop coverage certificate validated on the debutanizer twin; under review at *Computers & Chemical Engineering* (CACE-D-26-01079), reframed and ported after IECR declined on scope (`paper4/`) |
@@ -69,9 +69,9 @@ differs from the module numbering for Modules 2 and 3; the module mapping below 
   (JPROCONT-D-26-00618; earlier CACE-D-26-00944). Preprint as submitted to JPC:
   [doi:10.2139/ssrn.7181724](https://doi.org/10.2139/ssrn.7181724). Source: `paper/`.
 - **Module 1, second JPC submission (N1):** *When the laboratory is late: dead-time analysis and
-  compensation of conformal soft-sensor intervals.* Under review, *Journal of Process Control*
-  (JPROCONT-D-26-01273, submitted 2026-11-25), a new manuscript narrowed to one claim. Source as
-  submitted: `paper/n1_jpc/`. Protocol, evidence and the 15 Tennessee Eastman runs:
+  compensation of conformal soft-sensor intervals.* A new manuscript narrowed to one claim,
+  desk-rejected by the *Journal of Process Control* (JPROCONT-D-26-01273, submitted 2026-11-25,
+  decided 2026-11-26); next venue being chosen. Source as submitted: `paper/n1_jpc/`. Protocol, evidence and the 15 Tennessee Eastman runs:
   [doi:10.5281/zenodo.24357752](https://doi.org/10.5281/zenodo.24357752).
 - **Module 2 — Predictive Maintenance (Similarity-Calibrated Conformal):** *Similarity-Calibrated
   Conformal prediction: data-free coverage guarantees for remaining-useful-life intervals under

@@ -70,27 +70,33 @@ Gmail and added the M3 and M4 events this log was missing (THESIS_STANDARDS L10,
 | 2026-11-25 | RECORDED | N1 | JPC, presubmission | No reply to the inquiries of 4 and 7 November or to the follow-up of 19 November; Zenodo DOI 10.5281/zenodo.24357752 reserved for the evidence deposit built from tag `n1-jpc-submission` (13f602f) | Submission as a new manuscript on 25 November, Word files as the journal's system asks |
 | 2026-11-25 | EMAIL 11-25 05:17Z | N1 | JPC, JPROCONT-D-26-01273 | Submitted through Editorial Manager as a new manuscript, 13:17 Manila. The acknowledgement names Professor Martin Guay as the handling editor, which is the ingest queue's entry and may be reassigned | Under review. The predecessor's Senior Editor never answered the three presubmission emails |
 | 2026-11-25 | RECORDED | N1 | Zenodo | Evidence deposit published (10.5281/zenodo.24357752) and its files replaced the same day with the N1-only archive, the first build having held the whole repository (`docs/module1/ZENODO_N1.md`, Section 5) | Record verified: 4 files, 19.4 MB, archive 3.5 MB. DOI unchanged |
+| 2026-11-30 | EMAIL 11-26 14:33Z | N1 | JPC, JPROCONT-D-26-01273 | Desk decision by the Editor-in-Chief, 1 d 9 h after submission (paraphrase): the results may interest readers, but the technical development applies known techniques to well-characterized processes and makes no significant contribution to process systems and process control; every submission is pre-screened against the aims and scope | Rejected without review. Elsevier offered transfer to CACE, Results in Control and Optimization, Results in Engineering, CERD and Digital Chemical Engineering (reminder 11-29); not exercised. Next venue: `docs/module1/VENUE_STRATEGY_N1.md`, Section 6 |
 
-## Program decision record (verified 2026-10-09 from email headers)
+## Program decision record (verified 2026-10-09 from email headers; N1 added 2026-11-30)
 
 | Outcome | Submissions |
 |---|---|
-| Decided at the desk, no external reviewers | 8: M1 CACE-D-26-00944; M2 JRESS-D-26-04509; M3 JPROCONT-D-26-00565, CACE-D-26-01040, IEEE TCST 26-0876, CJCE 1404930; M4 IECR ie-2026-03342s, CACE-D-26-01079 |
+| Decided at the desk, no external reviewers | 9: M1 CACE-D-26-00944; N1 JPROCONT-D-26-01273; M2 JRESS-D-26-04509; M3 JPROCONT-D-26-00565, CACE-D-26-01040, IEEE TCST 26-0876, CJCE 1404930; M4 IECR ie-2026-03342s, CACE-D-26-01079 |
 | Reached reviewers | 2: M1 JPROCONT-D-26-00618 (rejected after 4 reviews, 41.7 days to decision); M2 JRESS-D-26-04700 (major revision after about 40 days, then accepted) |
 
-Desk decisions took a median of 6.9 days (range 0.4 to 55.3; the TCST figure includes a return for
-author-list and figure fixes). Reasons given at the desk, paraphrased: novelty or significance 4
-(M1 CACE, M3 JPC, M3 CACE, M4 CACE); scope, fit or readership 3 (M1 CACE, M3 TCST, M4 IECR); the
-manuscript's structure 1 (M2 04509); none stated 1 (M3 CJCE). M1's CACE letter gave two reasons, so
-the counts sum to 9. By venue: CACE 3 submissions and 3 desk rejections, twice in the same terms
-(within aims and scope, insufficient novelty); JPC 2 (1 desk, 1 reviewed); RESS 2 (1 desk,
-1 accepted). M5 has never been submitted: no journal sent a submission email for its title.
+The first eight desk decisions took a median of 6.9 days (range 0.4 to 55.3; the TCST figure
+includes a return for author-list and figure fixes); N1's took 1.4 days. Reasons given at the desk,
+paraphrased: novelty or significance 5 (M1 CACE, N1 JPC, M3 JPC, M3 CACE, M4 CACE); scope, fit or
+readership 3 (M1 CACE, M3 TCST, M4 IECR); the manuscript's structure 1 (M2 04509); none stated 1
+(M3 CJCE). M1's CACE letter gave two reasons, so the counts sum to 10. By venue: CACE 3 submissions
+and 3 desk rejections, twice in the same terms (within aims and scope, insufficient novelty); JPC 3
+(2 desk, 1 reviewed); RESS 2 (1 desk, 1 accepted). In all: 11 decided, 9 at the desk (82 %),
+2 reviewed, 1 accepted. M5 has never been submitted: no journal sent a submission email for its title.
 
 ## Register summary (JPROCONT-D-26-00618 plus CACE)
 
 42 records: 11 critical, 23 major, 7 minor, plus the editor decision.
 Proposed dispositions under N1: 13 FIX, 10 RESCOPE, 6 REWRITE, 5 REPORT, 5 EXPERIMENT,
 1 CLARIFY. Status of every record is `open` until its evidence artifact is committed.
+
+## Register summary (JPROCONT-D-26-01273, N1)
+
+One record, `N1.E.1`: the Editor-in-Chief's desk decision. Its answer is a venue, not a revision (`docs/module1/VENUE_STRATEGY_N1.md`, Section 6).
 
 ## Register summary (JRESS-D-26-04700, M2)
 

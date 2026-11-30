@@ -70,9 +70,16 @@ Then jump to **§0.5 Current state & resume here** (immediately below).
 > Also fixed that day: `scripts/check_author_block.py` read the full stop after an e-mail address
 > as part of it, so the private repo's Word generator was reported as carrying another author's
 > address. The rule now reads the domain label by label and still catches real variants.
-> Next: nothing to do until the journal writes. A desk decision at JPC took 0.4 to 55.3 days
-> across this program's eight desk decisions, and the predecessor took 41.7 days to a reviewed
-> decision.
+> Next: nothing to do until the journal writes. The program's eight desk decisions so far took a
+> median of 6.9 days (range 0.4 to 55.3), and the predecessor took 41.7 days to a reviewed
+> decision. (Reworded 2026-11-30: this line first credited that range to JPC alone.)
+> **2026-11-30: desk-rejected.** JPC's Editor-in-Chief declined JPROCONT-D-26-01273 on 2026-11-26,
+> 1.4 days after submission and without reviewers: the technical development applies known
+> techniques to well-characterized processes (paraphrase; the letter is in the private repo).
+> Program record: 11 decided submissions, 9 at the desk. Diagnosis, the transfer offer against
+> the venue rules, the ISA Transactions check and the options for Bien are in
+> `docs/module1/VENUE_STRATEGY_N1.md`, Section 6; nothing is built until he chooses. The frozen
+> copy in `paper/n1_jpc/` stays as it is.
 >
 > **Status update 2026-11-03 (M1 session).** N1 Phase 1 has run (pre-registration Section 9,
 > steps 5 to 7; runner 5ed6f0c, stage A 133b0f3, stage B and verdicts bd6454d; no deviation
@@ -101,6 +108,9 @@ Then jump to **§0.5 Current state & resume here** (immediately below).
 > revision (N1). M3 is paused after four desk rejections. M4 is under review at CACE
 > (CACE-D-26-01079). M5 is in progress. The papers table below is current; the prose after it
 > predates these events.
+> **Correction 2026-11-30 (N1 session).** M4 was not under review on 2026-10-09: CACE desk-rejected
+> CACE-D-26-01079 on 2026-07-14 (`docs/reviews/REVIEW_LOG.md`, program decision record, verified
+> from the email). The table below now says so.
 >
 > **2026-10-09, manuscripts split out:** the five manuscripts now live in the private repo
 > `beebzy-droid/ipis-papers`; this repo keeps each paper's frozen as-submitted copy and no
@@ -122,14 +132,14 @@ next module is MODULE 5, the dynamic/physical realization that lifts the per-cyc
 to a horizon guarantee and moves IPIS off the quasi-static twin. Start a fresh session for it
 (one session per module). Option-scale the dynamic-plant choice before building.**
 
-**Papers (status as of 2026-10-09; never edit a submitted manuscript without joint review):**
+**Papers (status as of 2026-11-30; never edit a submitted manuscript without joint review):**
 
 | Paper | Module | Journal | ID | Date | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | M1 soft sensor | Journal of Process Control | JPROCONT-D-26-00618 | 2026-06-12 | rejected after review; in revision (N1) | `paper/` |
+| 1 | M1 soft sensor | Journal of Process Control | JPROCONT-D-26-00618; N1: JPROCONT-D-26-01273 | 2026-06-12; N1 2026-11-25 | rejected after review; N1 desk-rejected 2026-11-26, next venue being chosen | `paper/`; N1: `paper/n1_jpc/` |
 | 2 | M3 RTO (distribution-free back-offs, comparative) | CJCE | 1404930, DESK-REJECTED; paused | 2026-09-28 | paused | `paper2/cjce/` |
 | 3 | M2 SCC | Reliability Engineering & System Safety | **JRESS-D-26-04700R1** | **2026-10-07** | **ACCEPTED 2026-10-09; online 2026-10-14, doi:10.1016/j.ress.2026.113634** | `paper3/` (preprint); `ipis-papers` |
-| 4 | M4 integration (composed certificate) | Computers & Chemical Engineering | **CACE-D-26-01079** | **2026-06-30** | under review | `paper4/` |
+| 4 | M4 integration (composed certificate) | Computers & Chemical Engineering | CACE-D-26-01079 | 2026-06-30 | desk-rejected 2026-07-14 (verified from the email, `docs/reviews/REVIEW_LOG.md`); not under review | `paper4/` |
 
 - **Paper 3 (SCC) final state: ACCEPTED 2026-10-09 (JRESS-D-26-04700R1).** One major revision
   (2 reviewers, 12 comments, all answered; record in `docs/module2/revision/`). The R1 manuscript
@@ -567,8 +577,9 @@ benchmark data are **not** CI-tested; library code + unit tests **are**.
 framework with five modules on a first-principles physics layer:
 
 1. **Module 1 — Soft Sensor** — real-time prediction of hard-to-measure quality
-   variables. **(✅ complete; N1 under review at JPC, JPROCONT-D-26-01273, submitted 2026-11-25;
-   its predecessor was rejected after review there)**
+   variables. **(✅ complete; N1 desk-rejected at JPC on 2026-11-26, JPROCONT-D-26-01273; its
+   predecessor was rejected after review there; next venue: `docs/module1/VENUE_STRATEGY_N1.md`,
+   Section 6)**
 2. **Module 2 — Predictive Maintenance** — anomaly detection + RUL. **(✅ complete; paper ACCEPTED, RESS, 2026-10-09)**
 3. **Module 3 — RTO** — constrained setpoint recommendations. **(✅ complete; paper paused after four desk rejections)**
 4. **Module 4 — Composed certificate** — the integrated SCC coverage guarantee. **(✅ complete; paper under review at CACE, CACE-D-26-01079)**
