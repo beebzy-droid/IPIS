@@ -447,6 +447,25 @@ Constraint added: P22. Cite Wang and Girolimetto (row 57) for delayed-feedback A
 unbounded intervals at gamma = 0.005 in four of five regions, as an empirical instance; claim
 nothing about the package itself.
 
+## Venue change: four related works, 2026-11-30
+
+Found when ISA Transactions was checked as the next venue (`VENUE_STRATEGY_N1.md`, Section 6),
+after the first submission. F4 is applied as written all the same: the manuscript has not been
+reviewed, and the resubmission is a submission. Read on the web or from open copies; nothing is
+stored in the repository.
+
+| # | Source | Finding | Bearing on N1'' |
+|---|---|---|---|
+| 58 | Chen, Wu, Dong and Hao, "A novel adaptive soft sensing framework for label delay in industrial data streams", ISA Transactions 174 (2026) 164-174, doi:10.1016/j.isatra.2025.09.007; abstract and highlights only, because the program keeps ISA's publications out of AI tools | ASSLD: an adaptive multilevel regression that reuses historical labelled data and trains on recent unlabelled samples while their labels are delayed. Point predictions; the abstract and highlights name no interval | (i), (ii) and (iii) do not fire on what was read. Bien reads the full text before the upload, because the cover letter places N1 beside it ("adapts the point predictor"). Cited in the introduction (P23) |
+| 59 | Lee and Lee, "Adaptive conformal prediction for full-scale plant pH forecasting under process drift", PMLR 329 (COPA 2026) 1043-1045; full text read (3 pages) | Split, weighted and adaptive conformal intervals and a rolling residual interval for a soft sensor's 10-min-ahead pH forecasts, evaluated offline on 5-min historical data from four units of a semiconductor wastewater plant. ACI at gamma = 0.01 reached coverage 0.898 against 0.90, and split conformal 0.716 to 0.747 | (i), (ii) and (iii) do not fire. The forecast horizon is two samples, but the paper does not say whether an ACI update waits for its label, and sets or analyses no delay: the process positioning below stands. Cited (P23) |
+| 60 | Diniz, Pinto, Matos, Luz, Pessin and Ueyama, "Enhancing operational safety with conformal prediction in soft sensors", IFAC-PapersOnLine 59(32) (2025) 84-89; full text read (open access) | Split conformal intervals over a sliding window for a soft sensor implemented in a programmable logic controller, each reference value available at once | (i), (ii) and (iii) do not fire: no delay. Cited (P23) |
+| 61 | Zhao, Yang and Wang, "Drift-aware online dynamic learning for nonstationary multivariate time series: application to sintering quality prediction", arXiv 2604.09358 v1 (10 April 2026); HTML and first page read | DA-MSDL: drift detected by maximum mean discrepancy triggers fine-tuning before the late laboratory labels arrive. Point forecasts | (i), (ii) and (iii) do not fire. Cited (P23) |
+
+Constraint added: P23. Cite rows 58 and 61 for label delay met by updating the point predictor,
+and rows 59 and 60 for conformal intervals on plant soft-sensor data without a delay analysis;
+claim nothing about their methods beyond that. The October database sweep missed row 58,
+although it falls within the sweep's window; the reason is not established.
+
 ## Verdict of the database sweep, 2026-10-22, updated 2026-10-27, 2026-10-28, 2026-11-03 and 2026-11-04
 
 - **F4 (i) does not fire.**
@@ -472,6 +491,7 @@ nothing about the package itself.
   - 2026-11-04, later: rows 53 to 55 add none. Wang and Hyndman's revision (row 55) reports
     infinite bounds for 12 to 89 % of the intervals of the multi-step ACI loop at steps tuned
     post hoc, without an analysis against the delay.
+  - 2026-11-30: rows 58 to 61 add none.
 - **F4 (ii) does not fire** (rows 21, 28; W4 and S4 hold only empirical widths). 2026-10-28:
   Areces et al. (row 44) relate the gain from modelling the scores to their lag-1
   autocorrelation, empirically and without delay.
@@ -500,6 +520,7 @@ nothing about the package itself.
   - 2026-11-04, later: rows 53 to 55 add none either. The nearest to the step-size clause is the
     post-hoc comparison of Wang and Hyndman's revision (row 55), which compares two loops rather
     than one loop with and without its forecaster, and tunes only the forecaster-free one.
+  - 2026-11-30: rows 58 to 61 add none, and no clause of claim 2' is touched.
 - **Section 3D**: the precision loss is Kitchin's (2026). The eventual short cycles and their
   sharing across seeds remain unreported (row 32).
 - **Process positioning.** The finding of rows 5 and 7 holds in both databases in its strict
@@ -513,6 +534,8 @@ nothing about the package itself.
   - The manuscript claims the analysis and the remedy under laboratory delay, not the
     conformal soft sensor (P13). G4 found nothing, but cannot test it (row 38 (c)).
     2026-11-03: G4b, with "conformal inference", finds nothing either.
+  - 2026-11-30: Lee and Lee (row 59) run ACI on a plant soft sensor's forecasts two samples
+    ahead, without saying whether an update waits for its label; no delay is set or analysed.
 
 Constraints added to the list at the top:
 - P5. Cite Wang and Hyndman (2024) for the multi-step delayed loop, its coverage bound (Cor. 1)

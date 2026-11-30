@@ -80,6 +80,15 @@ Then jump to **§0.5 Current state & resume here** (immediately below).
 > the venue rules, the ISA Transactions check and the options for Bien are in
 > `docs/module1/VENUE_STRATEGY_N1.md`, Section 6; nothing is built until he chooses. The frozen
 > copy in `paper/n1_jpc/` stays as it is.
+> **2026-11-30, 23:22 Manila: ISA Transactions.** Bien chose option A and ratified rule 5 (no
+> reply within 14 days to a presubmission inquiry counts as a decline). The ISA version is built
+> in the private repo (`paper/N1_SUBMISSION_SHEET_ISA.md`): Research Article, Analysis category,
+> double-anonymized; a 125-word abstract; the four related works, positioned in the introduction
+> (`docs/module1/LITERATURE_SWEEP_N1.md`, rows 58 to 61; none fires F4); numbered references; no
+> claim or number changed. ISA Transactions verified Q1 (SJR 2025). Waiting on Bien: the
+> institutional e-mail address that the journal requires of the corresponding author, which goes
+> on the title page and the cover letter before the final build. After submission, the
+> as-submitted copy is frozen here beside `paper/n1_jpc/` (`docs/PAPER_LIFECYCLE.md`).
 >
 > **Status update 2026-11-03 (M1 session).** N1 Phase 1 has run (pre-registration Section 9,
 > steps 5 to 7; runner 5ed6f0c, stage A 133b0f3, stage B and verdicts bd6454d; no deviation

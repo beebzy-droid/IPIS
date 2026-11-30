@@ -63,6 +63,9 @@ What the verified record changes for N1:
    zero-cost criterion is the author's standing preference).
 4. The decision waits for Phase 1: if F1 to F3 fire on process data, the paper's shape and
    venue change.
+5. Silence is a decline: no reply within 14 days to a presubmission inquiry counts as a decline,
+   and the next venue goes ahead. Proposed in Section 6 after JPC; ratified by Bien on 2026-11-30
+   at 23:22 Manila.
 
 ## 3. Shortlist (fit judged from general knowledge; metrics verified in Phase 5 from each
 journal's own pages, never aggregators)
@@ -131,7 +134,8 @@ decisions (`docs/reviews/REVIEW_LOG.md`, program decision record).
 
 **Lesson.** Three emails to the predecessor's Senior Editor went unanswered (4, 7 and 19 November).
 From a journal that had already declined this line of work twice, silence was the answer. Proposed
-rule, for Bien to ratify: no reply within 14 days to a presubmission inquiry counts as a decline.
+rule: no reply within 14 days to a presubmission inquiry counts as a decline. Ratified on
+2026-11-30 as rule 5 (Section 2).
 
 **Elsevier's transfer offer against rules 1 to 3.** Offer of 2026-11-26, reminder 2026-11-29, no
 deadline stated; "Decline all" on the offer page stops the reminders. Charges as shown in the
@@ -151,8 +155,9 @@ so the gold open-access routes would cost at least part of the charge.
 
 **ISA Transactions, the fallback that Section 5 fixed, checked on 2026-11-30.**
 - Rule 1 met. Chen, Wu, Dong and Hao, "A novel adaptive soft sensing framework for label delay in
-  industrial data streams", ISA Transactions (2025), doi:10.1016/j.isatra.2025.09.007: updating a
-  soft sensor when the quality labels arrive late.
+  industrial data streams", ISA Transactions 174 (2026) 164-174, online 10 September 2025,
+  doi:10.1016/j.isatra.2025.09.007: updating a soft sensor when the quality labels arrive late.
+  Volume and pages from the ScienceDirect page's citation metadata, read 2026-11-30.
 - Scope, from the journal's page (https://shop.elsevier.com/journals/isa-transactions/0019-0578):
   its measurement topics include inferential measurement and soft sensors. ISA's description of the
   journal says research articles are normally illustrated with simulations, and defines an
@@ -161,11 +166,15 @@ so the gold open-access routes would cost at least part of the charge.
 - Rule 3 met: a hybrid journal, so the subscription route costs nothing (open access is optional,
   US$3,950).
 - Time: Elsevier's page for the journal gives 241 days from submission to acceptance.
-- Q1: general knowledge, not yet verified on Scopus.
+- Q1, verified 2026-11-30: SJR 2025 1.458, best quartile Q1, 7th of 205 in Instrumentation
+  (SCImago, computed from Scopus data).
 - To read before formatting: ISA forbids entering its own intellectual property (its standards and
   publications) into AI tools. That concerns ISA's content, not an author's AI-assisted manuscript,
   but whether the journal adds anything to Elsevier's disclosure policy must be read in its Guide
-  for Authors.
+  for Authors. Read 2026-11-30 (the Guide's PDF, from Bien): its section on generative AI is
+  Elsevier's policy, a declaration in its own section before the references, and adds nothing on
+  ISA's content. The program keeps ISA's publications out of AI tools all the same: Chen et al.
+  was read from its abstract and highlights only.
 
 **Related work that N1 does not yet cite**, found on 2026-11-30, to be read and positioned before
 any resubmission:
@@ -180,6 +189,8 @@ any resubmission:
 4. Drift-aware multi-scale dynamic learning for soft sensing under label latency (sintering),
    arXiv 2604.09358 (2026).
 The October sweep missed the first of these, although it falls within the sweep's window.
+All four are cited in the ISA version's introduction (2026-11-30); none fires F4
+(`LITERATURE_SWEEP_N1.md`, rows 58 to 61).
 
 **Options put to Bien on 2026-11-30.** Nothing is built until he chooses (the ratify-before-building
 rule).
@@ -193,3 +204,13 @@ rule).
 
 Excluded: JPC (declined this work twice), CACE (0 of 3 at the desk), and the gold open-access
 offers (rule 3).
+
+**Decision, 2026-11-30 at 23:22 Manila.** Bien chose A ("Green A"), ratified rule 5 and sent ISA
+Transactions' Guide for Authors. The submission is built in the private repo
+(`paper/N1_SUBMISSION_SHEET_ISA.md`): a Research Article in the Analysis category under
+double-anonymized review; an abstract of at most 125 words; an anonymized manuscript of at most 30
+pages at 12-point Times (27 as built, 28 with every font at 12 points) and a separate title page;
+numbered references with abbreviated journal titles; figures also as separate vector files; the
+four works above; no new experiments, no change to any claim or number. The corresponding author
+must register and submit with an institutional e-mail address (the Guide), which the program had
+not yet used: the one input still missing.

@@ -71,7 +71,7 @@ differs from the module numbering for Modules 2 and 3; the module mapping below 
 - **Module 1, second JPC submission (N1):** *When the laboratory is late: dead-time analysis and
   compensation of conformal soft-sensor intervals.* A new manuscript narrowed to one claim,
   desk-rejected by the *Journal of Process Control* (JPROCONT-D-26-01273, submitted 2026-11-25,
-  decided 2026-11-26); next venue being chosen. Source as submitted: `paper/n1_jpc/`. Protocol, evidence and the 15 Tennessee Eastman runs:
+  decided 2026-11-26); next venue ISA Transactions, chosen 2026-11-30 (`docs/module1/VENUE_STRATEGY_N1.md`, Section 6). Source as submitted to JPC: `paper/n1_jpc/`. Protocol, evidence and the 15 Tennessee Eastman runs:
   [doi:10.5281/zenodo.24357752](https://doi.org/10.5281/zenodo.24357752).
 - **Module 2 — Predictive Maintenance (Similarity-Calibrated Conformal):** *Similarity-Calibrated
   Conformal prediction: data-free coverage guarantees for remaining-useful-life intervals under
