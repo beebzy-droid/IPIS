@@ -94,6 +94,14 @@ Then jump to **§0.5 Current state & resume here** (immediately below).
 > City 1101, Philippines; bgbusico@up.edu.ph) in `docs/AUTHOR.md`, which the checker now accepts
 > beside the two older blocks. He registered on ISA Transactions' EM and read Chen et al. in full.
 > The final upload set is built in the private repo (`paper/submission_isa_v1/`); next, his upload.
+> **2026-12-01, later: declined at ISA for capacity; transfer to Measurement.** Submitted as
+> ISATRANS-D-26-06260 and declined by the Editor-in-Chief at 09:37 Manila for editorial capacity
+> (work broadly within scope; no resubmission to ISA within eight months). At 22:18 Bien chose
+> Elsevier's transfer to Measurement (Elsevier, IMEKO; Q1) with a full rewrite for its metrology
+> requirements, no new runs (`docs/module1/VENUE_STRATEGY_N1.md`, Section 7). In this repo the
+> tables and Figure 3 now say UIS for the uninformative share, regenerated from the unchanged
+> evidence. Waiting on Bien: the ISA receipt time and decision letter (records, and the frozen
+> `paper/n1_isa/`), the transfer's expiry date, and the Scopus exports for queries S13 to S18.
 >
 > **Status update 2026-11-03 (M1 session).** N1 Phase 1 has run (pre-registration Section 9,
 > steps 5 to 7; runner 5ed6f0c, stage A 133b0f3, stage B and verdicts bd6454d; no deviation

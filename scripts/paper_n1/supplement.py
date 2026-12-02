@@ -5,7 +5,7 @@ Written from the stage B evidence to docs/paper/figures/n1/:
   key fields, the step size per regime and the Section 5.4 metrics. TEP units: the mean over the
   15 runs, with the 95 % t interval where the stage B summary holds one, and run means of the
   width percentiles. Debutanizer: the single stream's values, with the 95 % circular block
-  bootstrap interval of U and coverage over all evaluation rows (stage B `intervals`).
+  bootstrap interval of the UIS and coverage over all evaluation rows (stage B `intervals`).
 - n1_supp_contrasts.csv: every paired contrast (TEP: mean and 95 % t interval over the runs;
   debutanizer: block bootstrap over all evaluation rows).
 - n1_supp_baselines.csv: the four baselines at every theta of the units that ran them (T1 and the
@@ -228,7 +228,7 @@ def primary_table(unit: str, b: dict) -> str:
     lines = [
         r"\begin{tabular}{@{}rllrrrrrr@{}}",
         r"\toprule",
-        r"$\theta$ & & Policy & Step & $U$ (\%) & Coverage & Median width & "
+        r"$\theta$ & & Policy & Step & UIS (\%) & Coverage & Median width & "
         r"Worst rolling & IACT \\",
         r"\midrule",
     ]
@@ -262,8 +262,8 @@ def loops_table(b: dict) -> str:
     lines = [
         r"\begin{tabular}{@{}llrrrrrr@{}}",
         r"\toprule",
-        r"Loop & Policy & $U$ (\%) & Coverage & Median width & Worst rolling & IACT & "
-        r"$U$ (\%), compensated \\",
+        r"Loop & Policy & UIS (\%) & Coverage & Median width & Worst rolling & IACT & "
+        r"UIS (\%), compensated \\",
         r"\midrule",
     ]
     for i, (loop, loop_name) in enumerate(LOOPS):
@@ -303,7 +303,7 @@ def baselines_table(units: dict[str, dict]) -> str:
     lines = [
         r"\begin{tabular}{@{}lrlrrr@{}}",
         r"\toprule",
-        r"Unit & $\theta$ & Method & $U$ (\%) & Coverage & F7 width \\",
+        r"Unit & $\theta$ & Method & UIS (\%) & Coverage & F7 width \\",
         r"\midrule",
     ]
     first_unit = True

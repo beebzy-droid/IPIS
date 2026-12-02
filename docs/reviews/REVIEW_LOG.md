@@ -11,6 +11,10 @@ tracked from 2026-09-18 to 2026-10-09 and was removed from public git history by
 recorded in `HISTORY_REWRITE.md`. All peer-review material now lives in the private `ipis-papers`
 repo (`docs/PAPER_LIFECYCLE.md`).
 
+## Register summary (ISATRANS-D-26-06260, N1)
+
+One record, `N1.E.2`: the Editor-in-Chief's capacity decision. Its answer is the transfer to Measurement (`docs/module1/VENUE_STRATEGY_N1.md`, Section 7).
+
 ## Timeline
 
 Evidence levels: EMAIL (the email that carried the event; its header timestamp in UTC, written
@@ -72,22 +76,25 @@ Gmail and added the M3 and M4 events this log was missing (THESIS_STANDARDS L10,
 | 2026-11-25 | RECORDED | N1 | Zenodo | Evidence deposit published (10.5281/zenodo.24357752) and its files replaced the same day with the N1-only archive, the first build having held the whole repository (`docs/module1/ZENODO_N1.md`, Section 5) | Record verified: 4 files, 19.4 MB, archive 3.5 MB. DOI unchanged |
 | 2026-11-30 | EMAIL 11-26 14:33Z | N1 | JPC, JPROCONT-D-26-01273 | Desk decision by the Editor-in-Chief, 1 d 9 h after submission (paraphrase): the results may interest readers, but the technical development applies known techniques to well-characterized processes and makes no significant contribution to process systems and process control; every submission is pre-screened against the aims and scope | Rejected without review. Elsevier offered transfer to CACE, Results in Control and Optimization, Results in Engineering, CERD and Digital Chemical Engineering (reminder 11-29); not exercised. Next venue: `docs/module1/VENUE_STRATEGY_N1.md`, Section 6 |
 | 2026-11-30 | RECORDED | N1 | ISA Transactions | Bien chose option A of the venue strategy, ISA Transactions, at 23:22 Manila, ratified rule 5 (no reply within 14 days to a presubmission inquiry counts as a decline) and sent the journal's Guide for Authors | Submission prepared in the private repo (`paper/N1_SUBMISSION_SHEET_ISA.md`); waits for the institutional e-mail the Guide requires of the corresponding author |
+| 2026-12-01 | EMAIL 12-01 01:37Z | N1 | ISA Transactions, ISATRANS-D-26-06260 | Desk decision by the Editor-in-Chief (paraphrase): declined without reviewers because the editors expert in the topic are overloaded; the work falls broadly within the journal's general scope; ISA Transactions will not consider it again within eight months (before 2027-08-01). Transfer offered to Measurement, Array, Results in Engineering, the International Journal of Electrical Power and Energy Systems and Ain Shams Engineering Journal | Submitted the same day; the receipt time is added from the Editorial Manager e-mail. Letter in the private repo |
+| 2026-12-01 | RECORDED | N1 | Measurement | Bien chose the transfer to Measurement at 22:18 Manila and sent its Guide for Authors; scope ratified: a full rewrite for the journal's metrology requirements, no new runs, Word single column | Rewrite in the private repo (`paper/N1_MEASUREMENT_PLAN.md`); venue record `docs/module1/VENUE_STRATEGY_N1.md`, Section 7 |
 
-## Program decision record (verified 2026-10-09 from email headers; N1 added 2026-11-30)
+## Program decision record (verified 2026-10-09 from email headers; N1 added 2026-11-30 and 2026-12-02)
 
 | Outcome | Submissions |
 |---|---|
-| Decided at the desk, no external reviewers | 9: M1 CACE-D-26-00944; N1 JPROCONT-D-26-01273; M2 JRESS-D-26-04509; M3 JPROCONT-D-26-00565, CACE-D-26-01040, IEEE TCST 26-0876, CJCE 1404930; M4 IECR ie-2026-03342s, CACE-D-26-01079 |
+| Decided at the desk, no external reviewers | 10: M1 CACE-D-26-00944; N1 JPROCONT-D-26-01273, ISATRANS-D-26-06260; M2 JRESS-D-26-04509; M3 JPROCONT-D-26-00565, CACE-D-26-01040, IEEE TCST 26-0876, CJCE 1404930; M4 IECR ie-2026-03342s, CACE-D-26-01079 |
 | Reached reviewers | 2: M1 JPROCONT-D-26-00618 (rejected after 4 reviews, 41.7 days to decision); M2 JRESS-D-26-04700 (major revision after about 40 days, then accepted) |
 
 The first eight desk decisions took a median of 6.9 days (range 0.4 to 55.3; the TCST figure
-includes a return for author-list and figure fixes); N1's took 1.4 days. Reasons given at the desk,
+includes a return for author-list and figure fixes); N1's took 1.4 days at JPC and less than a day
+at ISA Transactions. Reasons given at the desk,
 paraphrased: novelty or significance 5 (M1 CACE, N1 JPC, M3 JPC, M3 CACE, M4 CACE); scope, fit or
 readership 3 (M1 CACE, M3 TCST, M4 IECR); the manuscript's structure 1 (M2 04509); none stated 1
-(M3 CJCE). M1's CACE letter gave two reasons, so the counts sum to 10. By venue: CACE 3 submissions
+(M3 CJCE); editorial capacity 1 (N1 ISA). M1's CACE letter gave two reasons, so the counts sum to 11. By venue: CACE 3 submissions
 and 3 desk rejections, twice in the same terms (within aims and scope, insufficient novelty); JPC 3
-(2 desk, 1 reviewed); RESS 2 (1 desk, 1 accepted). In all: 11 decided, 9 at the desk (82 %),
-2 reviewed, 1 accepted. M5 has never been submitted: no journal sent a submission email for its title.
+(2 desk, 1 reviewed); RESS 2 (1 desk, 1 accepted); ISA Transactions 1 (1 desk). In all: 12 decided, 10 at the desk
+(83 %), 2 reviewed, 1 accepted. M5 has never been submitted: no journal sent a submission email for its title.
 
 ## Register summary (JPROCONT-D-26-00618 plus CACE)
 

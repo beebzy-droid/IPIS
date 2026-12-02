@@ -1,4 +1,4 @@
-"""The diagnosis: uninformative intervals rise with the dead time while coverage reads nominal.
+"""The diagnosis: the uninformative share rises with the dead time while coverage reads nominal.
 
 Sequential loop, stored pairing, three step-size policies (delay-blind, the white-noise rule,
 replay to eps / 2), uncompensated and compensated, at every theta of T1 (3-min updates) and T2
@@ -33,14 +33,14 @@ POLICIES = (
     ("blind", "delay-blind", SERIES[1]),
     ("design", "white-noise rule", SERIES[2]),
 )
-METRICS = (("u", 100.0, "uninformative intervals U (%)"), ("coverage", 1.0, "coverage"))
+METRICS = (("u", 100.0, "uninformative share, UIS (%)"), ("coverage", 1.0, "coverage"))
 BUDGET = 0.02
 NOMINAL = 0.90
 DX = {"aware_half": -0.14, "blind": 0.0, "design": 0.14}
 
 
 def cells(in_dir: Path | None = None) -> list[tuple[str, int, str, str, str, float, float, float]]:
-    """(arm, theta, comp, policy, metric, mean, lo, hi) for U and coverage."""
+    """(arm, theta, comp, policy, metric, mean, lo, hi) for the UIS and coverage."""
     out = []
     for arm, _ in ARMS:
         b = load(f"phase1_stageB_{arm}", in_dir)
@@ -107,7 +107,7 @@ def render(in_dir: Path | None = None, out_dir: Path | None = None) -> list[Path
                 if col == 0:
                     ax.set_ylabel(ylabel)
         groups.append((group, header))
-    axes = np.array(fig.axes).reshape(4, 2).T  # rows U, coverage; columns in panel order
+    axes = np.array(fig.axes).reshape(4, 2).T  # rows UIS, coverage; columns in panel order
     for row in range(2):
         for a in range(2):
             left, right = axes[row, 2 * a], axes[row, 2 * a + 1]
@@ -127,7 +127,9 @@ def render(in_dir: Path | None = None, out_dir: Path | None = None) -> list[Path
         for (_, label, colour), marker in zip(POLICIES, MARKERS, strict=True)
     ]
     handles.append(
-        Line2D([], [], color=INK["muted"], lw=0.8, label="U budget (2 %), nominal coverage (0.90)")
+        Line2D(
+            [], [], color=INK["muted"], lw=0.8, label="UIS budget (2 %), nominal coverage (0.90)"
+        )
     )
     legend_below(fig, handles, ncol=4, handletextpad=0.4, columnspacing=1.4)
     paths = save_figure(fig, "n1_diagnosis", out_dir)

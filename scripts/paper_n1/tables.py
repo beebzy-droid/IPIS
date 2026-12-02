@@ -62,14 +62,14 @@ def rules_table(v: dict) -> tuple[str, list[list[str]]]:
         [
             "F2",
             r"TEP T1, $\theta=4$ vs 0",
-            rf"$\Delta U$ = {pp(f2t['ci975']['mean'])} pp, 97.5\,\% CI {ci(f2t['ci975'])}; "
+            rf"$\Delta$UIS = {pp(f2t['ci975']['mean'])} pp, 97.5\,\% CI {ci(f2t['ci975'])}; "
             rf"{n_pos} of {len(f2t['diff_per_run'])} runs",
             "shown" if f2t["shows_increase"] else "not shown",
         ],
         [
             "F2",
             r"Debutanizer, $\theta=3$ vs 0",
-            rf"$\Delta U$ = {pp(f2d['ci975']['mean'])} pp, 97.5\,\% CI {ci(f2d['ci975'])} "
+            rf"$\Delta$UIS = {pp(f2d['ci975']['mean'])} pp, 97.5\,\% CI {ci(f2d['ci975'])} "
             rf"({f2d['ci975']['blocks']} blocks)",
             "shown" if f2d["shows_increase"] else "not shown",
         ],
@@ -83,13 +83,13 @@ def rules_table(v: dict) -> tuple[str, list[list[str]]]:
         [
             "F5a",
             r"TEP T1, $\theta=4$, uncompensated",
-            rf"mean $U$ = {pp(dec['F5a']['mean_u'])}\,\% (budget {pp(dec['F5a']['budget'], 0)}\,\%)",
+            rf"mean UIS = {pp(dec['F5a']['mean_u'])}\,\% (budget {pp(dec['F5a']['budget'], 0)}\,\%)",
             "fires" if dec["F5a"]["fires"] else "does not fire",
         ],
         [
             "F5b",
             r"TEP T1, $\theta=4$, compensated",
-            rf"mean $U$ = {pp(dec['F5b']['mean_u'])}\,\% (budget {pp(dec['F5b']['budget'], 0)}\,\%)",
+            rf"mean UIS = {pp(dec['F5b']['mean_u'])}\,\% (budget {pp(dec['F5b']['budget'], 0)}\,\%)",
             "fires" if dec["F5b"]["fires"] else "does not fire",
         ],
         [
@@ -174,7 +174,7 @@ def t1_table(b: dict) -> tuple[str, list[list[str]]]:
         ["\\quad 95\\,\\% CI"] + [ci(x[m], s, d) if m in x else "--" for m, s, d in T1_METRICS]
     )
     head = (
-        "Cell & $U$ (\\%) & Coverage & Median width & Worst rolling coverage & "
+        "Cell & UIS (\\%) & Coverage & Median width & Worst rolling coverage & "
         "sd($\\alpha$) & IACT \\\\"
     )
     body = ["\\begin{tabular}{@{}lrrrrrr@{}}", "\\toprule", head, "\\midrule"]
@@ -223,7 +223,7 @@ def baselines_table(v: dict) -> tuple[str, list[list[str]]]:
             ]
         )
     head = (
-        "Method & $U$ (\\%) & Coverage & Valid & F7 width & "
+        "Method & UIS (\\%) & Coverage & Valid & F7 width & "
         "Coverage-matched width change & F7 fires \\\\"
     )
     body = ["\\begin{tabular}{@{}lrrcrrc@{}}", "\\toprule", head, "\\midrule"]

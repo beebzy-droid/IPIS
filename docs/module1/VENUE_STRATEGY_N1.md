@@ -214,3 +214,46 @@ numbered references with abbreviated journal titles; figures also as separate ve
 four works above; no new experiments, no change to any claim or number. The corresponding author
 must register and submit with an institutional e-mail address (the Guide), which the program had
 not yet used: the one input still missing.
+
+## 7. Outcome at ISA Transactions and the transfer to Measurement, 2026-12-01
+
+**Outcome.** Submitted on 2026-12-01 as ISATRANS-D-26-06260 (the receipt time is added from the
+Editorial Manager e-mail when Bien sends it); declined by the Editor-in-Chief on 2026-12-01 at
+01:37Z (09:37 Manila), without reviewers, for the journal's editorial capacity. The letter finds the work broadly within the journal's general scope, says that the editors expert in its topic are overloaded, and says that ISA Transactions will not consider it again within eight months, that is before 2027-08-01. The letter belongs in the private repo with the
+ISA set (`paper/submission_isa_v1/`).
+
+**Diagnosis.** A capacity decision says little about the manuscript, and a capacity letter cannot be told apart from a polite triage; the scope finding supports the measurement framing that the ISA version introduced. Nothing in the letter asks for a
+change.
+
+**Record.** 12 decided submissions, 10 at the desk (83 %), 2 reviewed, 1 accepted
+(`docs/reviews/REVIEW_LOG.md`, program decision record).
+
+**Elsevier's transfer offer, as shown in the decision e-mail.** Measurement (impact factor 6.1,
+CiteScore 10.2, 7 days to first decision, open access US$3,480 or the subscription route at no
+charge), Array, Results in Engineering (US$2,320), the International Journal of Electrical Power and
+Energy Systems (US$4,190) and Ain Shams Engineering Journal (US$1,800). Measurement against the
+rules: rule 3 met by the subscription route; rule 1 met by Meng et al., Measurement 289 (2026)
+122647, a soft sensor with PID-guided conformal inference; Q1, SJR 2025 1.145 (SCImago). The other
+four were not assessed further.
+
+**Decision, 2026-12-01 at 22:18 Manila.** Bien chose the transfer to Measurement ("Green A"), with
+quality before speed, and sent its Guide for Authors (printed 1 December 2026). Scope ratified the
+same night: a full rewrite for the journal, no new runs; Word, single column; Scopus queries run by
+the session. The Guide desk-rejects machine-learning papers that do not advance measurement science
+in a measurement context, replicably and with specific metrics; it asks for the disciplined use of
+the VIM and GUM terms and for a critical review of the state of the art in instrumentation and
+measurement, and the cover letter must say how the paper meets these requirements. Other limits:
+at most 30 pages, an abstract of at most 250 words, 1 to 7 keywords, double-anonymized review with a
+separate title page, research data under the journal's Option C.
+
+**What the rewrite changes.** No claim or number of the pre-registered study. The terms follow the
+VIM and the GUM (the article's Section 2.1): the soft sensor is a measurement model, its interval
+plays the part of a coverage interval for the reference result, the online update is an adjustment
+and not a calibration, and the uninformative share is written UIS. Two discussion subsections are
+new: what the interval covers, with a post hoc calculation labelled as such (the analyzer noise of
+standard deviation 0.5 mol % is 38 to 61 % of the residual variance, so the intervals over-cover the
+measurand under a Gaussian approximation), and the interval loop as part of the measuring system.
+The introduction reviews the instrumentation and measurement literature on the uncertainty of
+machine-learning measurement models. The tables and Figure 3 carry the UIS label, regenerated from
+the unchanged evidence (`scripts/paper_n1/`). The private repo holds the plan and the submission
+sheet (`paper/N1_MEASUREMENT_PLAN.md`, `paper/N1_SUBMISSION_SHEET_MEASUREMENT.md`).
